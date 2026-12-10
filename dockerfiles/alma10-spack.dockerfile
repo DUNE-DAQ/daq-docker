@@ -27,6 +27,7 @@ RUN yum clean all \
     gcc-gfortran libgcc bzip2 bzip2-devel bzip2-libs unzip librdmacm \
     libuuid-devel python3-setuptools python3-setuptools_scm python3-pip \
     python3-pyyaml libusbx-devel texinfo patch libbsd-devel libnsl2 \
+    procps-ng jq diffutils \
  && yum clean all
 
 RUN mkdir -p /dunedaq/run && chmod go+rw /dunedaq/run
