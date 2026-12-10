@@ -36,7 +36,7 @@ RUN yum clean all \
 RUN yum clean all \
  && yum -y install \
     texinfo patch libbsd-devel \
-    libnsl2 procps-ng jq \
+    libnsl2 procps-ng jq diffutils \
  && yum clean all
 
 RUN mkdir -p /dunedaq/run && chmod go+rw /dunedaq/run
